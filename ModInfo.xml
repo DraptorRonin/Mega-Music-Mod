@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<mod description="A mod that adds 50 new Adventure Objects (43 Static Ornaments, 7 Handheld Objects), all of which are from Darkspore itself! " displayName="Darkspore Objects" dllsBuild="$SPOREMOD_DLLS_BUILD" githubUrl="https://github.com/DraptorRonin/Darkspore-Objects" hasCustomInstaller="false" installerSystemVersion="1.0.1.2" isExperimental="$SPOREMOD_EXPERIMENTAL" unique="DarksporeObjects" websiteUrl="https://github.com/DraptorRonin/Darkspore-Objects">
+  <prerequisite game="GalacticAdventures">Darkspore_Objects.package</prerequisite>
+</mod>
